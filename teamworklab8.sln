@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "teamworklab8", "teamworklab8\teamworklab8.pyproj", "{E146EFD2-22B5-4515-B557-F95E8E7949D9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E146EFD2-22B5-4515-B557-F95E8E7949D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E146EFD2-22B5-4515-B557-F95E8E7949D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EF73EC91-0029-49DF-900D-933A2FFE9D99}
+	EndGlobalSection
+EndGlobal
